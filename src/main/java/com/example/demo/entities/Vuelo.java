@@ -37,7 +37,7 @@ public class Vuelo extends Base {
     )
     private List<Aeropuerto> escalas;
     
-    @OneToMany(mappedBy = "vuelo")
+    @OneToMany(mappedBy = "vuelo", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Tarifa> tarifas = new ArrayList<>();
     
     public Vuelo() {
@@ -48,6 +48,11 @@ public class Vuelo extends Base {
         this.piloto = piloto;
         this.fecha = fecha;
         this.aerolinea = aerolinea;
+    }
+
+    public void addTarifa(Tarifa tarifa) {
+        this.tarifas.add(tarifa);
+        tarifa.setVuelo(this);
     }
     
 

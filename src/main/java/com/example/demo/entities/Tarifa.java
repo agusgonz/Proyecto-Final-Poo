@@ -25,7 +25,7 @@ public class Tarifa extends Base {
     @JoinColumn(name = "vuelo")
     private Vuelo vuelo;
 
-    public Tarifa(int impuestoTarifa, int precioTarifa, Clase claseTarifa, Vuelo vuelo) {
+    public Tarifa(int impuestoTarifa, int precioTarifa, Clase claseTarifa,  Vuelo vuelo) {
         this.impuestoTarifa = impuestoTarifa;
         this.precioTarifa = precioTarifa;
         this.claseTarifa = claseTarifa;

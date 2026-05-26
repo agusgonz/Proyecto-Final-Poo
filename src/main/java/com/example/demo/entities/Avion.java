@@ -20,6 +20,10 @@ public class Avion extends Base implements Especificacion {
     @JoinColumn(name = "avion")
     private List<Asiento> asientos = new ArrayList<>();
 
+    public Avion(String marcaAvion) {
+        this.marcaAvion = marcaAvion;
+    }
+
     public Avion() {
     }
 

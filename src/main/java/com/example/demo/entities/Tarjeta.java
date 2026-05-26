@@ -20,6 +20,11 @@ public class Tarjeta extends Pago {
     public Tarjeta() {
     }
 
+    public Tarjeta(int numeroTarjeta, TipoTarjeta tipoTarjeta) {
+        this.numeroTarjeta = numeroTarjeta;
+        this.tipoTarjeta = tipoTarjeta;
+    }
+
     public Tarjeta(int numeroTarjeta, TipoTarjeta tipoTarjeta, int cantidadPago) {
         super(cantidadPago);
         this.numeroTarjeta = numeroTarjeta;
